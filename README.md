@@ -41,39 +41,39 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.52.2` (2026-11-11)
-- **Last commit**: 2026-11-24
+- **Latest**: `v1.53.0` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 4,236 · **Forks**: 197 · **Open issues**: 592 · **Contributors**: 93
+- **Stars**: 4,238 · **Forks**: 197 · **Open issues**: 593 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 306 · **Merged PRs**: 741 · **Open PRs**: 24 · **Closed issues**: 463 · **Open issues**: 129 · **Commits**: 3069
+- **Releases**: 307 · **Merged PRs**: 745 · **Open PRs**: 26 · **Closed issues**: 464 · **Open issues**: 129 · **Commits**: 3077
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 7 | 1 | 5 | 3 | 11 |
-| last60d | 2026-10-01 | 5 | 9 | 1 | 7 | 3 | 18 |
-| 90d | 2026-09-01 | 8 | 18 | 1 | 8 | 4 | 42 |
-| last180d | 2026-06-03 | 14 | 37 | 4 | 20 | 7 | 114 |
-| 360d | 2025-12-05 | 35 | 89 | 8 | 62 | 26 | 311 |
-| last720d | 2024-12-10 | 81 | 193 | 15 | 148 | 48 | 855 |
+| 30d | 2026-11-01 | 4 | 9 | 3 | 6 | 3 | 18 |
+| last60d | 2026-10-02 | 6 | 13 | 3 | 8 | 3 | 25 |
+| 90d | 2026-09-02 | 8 | 22 | 3 | 9 | 4 | 49 |
+| last180d | 2026-06-04 | 14 | 40 | 6 | 21 | 7 | 121 |
+| 360d | 2025-12-06 | 36 | 93 | 10 | 63 | 26 | 318 |
+| last720d | 2024-12-11 | 82 | 197 | 17 | 149 | 48 | 863 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [typos-v1.52.2-aarch64-apple-darwin.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-aarch64-apple-darwin.tar.gz) | 3.2 MiB | `native/darwin/arm64` |
-| [typos-v1.52.2-aarch64-pc-windows-msvc.zip](https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-aarch64-pc-windows-msvc.zip) | 2.9 MiB | `native/win/arm64` |
-| [typos-v1.52.2-aarch64-unknown-linux-musl.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-aarch64-unknown-linux-musl.tar.gz) | 6.9 MiB | `native/linux/arm64/musl` |
-| [typos-v1.52.2-x86_64-apple-darwin.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-x86_64-apple-darwin.tar.gz) | 3.3 MiB | `native/darwin/x64` |
-| [typos-v1.52.2-x86_64-pc-windows-msvc.zip](https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-x86_64-pc-windows-msvc.zip) | 3.1 MiB | `native/win/x64` |
-| [typos-v1.52.2-x86_64-unknown-linux-musl.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-x86_64-unknown-linux-musl.tar.gz) | 7.9 MiB | `native/linux/x64/musl` |
+| [typos-v1.53.0-aarch64-apple-darwin.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-apple-darwin.tar.gz) | 3.2 MiB | `native/darwin/arm64` |
+| [typos-v1.53.0-aarch64-pc-windows-msvc.zip](https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-pc-windows-msvc.zip) | 3.0 MiB | `native/win/arm64` |
+| [typos-v1.53.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-unknown-linux-musl.tar.gz) | 6.9 MiB | `native/linux/arm64/musl` |
+| [typos-v1.53.0-x86_64-apple-darwin.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-apple-darwin.tar.gz) | 3.3 MiB | `native/darwin/x64` |
+| [typos-v1.53.0-x86_64-pc-windows-msvc.zip](https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-pc-windows-msvc.zip) | 3.1 MiB | `native/win/x64` |
+| [typos-v1.53.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-unknown-linux-musl.tar.gz) | 7.9 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for typos lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:10:16Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:25:48Z._
