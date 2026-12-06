@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3379649,
       "digest": "sha256:a4877e9ec7062dcd4115a65184c31452dbdc59f06e42c81e13a2230710d92717",
-      "download_count": 939,
+      "download_count": 1153,
       "created_at": "2026-12-01T03:35:26Z",
       "updated_at": "2026-12-01T03:35:27Z",
       "browser_download_url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3108626,
       "digest": "sha256:0f9b02f7f239fd09bcf0dca56fea07a23aec82d1cbd0f2d2b2eb1320de38eb48",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-12-01T03:35:14Z",
       "updated_at": "2026-12-01T03:35:14Z",
       "browser_download_url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-pc-windows-msvc.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7248393,
       "digest": "sha256:836dc050ba38f728ec8ed35ecb6d47d2959a8a6a9f22003c2dac0e08e605f7e6",
-      "download_count": 1597,
+      "download_count": 1982,
       "created_at": "2026-12-01T03:34:18Z",
       "updated_at": "2026-12-01T03:34:19Z",
       "browser_download_url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-unknown-linux-musl.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3495240,
       "digest": "sha256:5324d78ad8e0ee0579e515fdfb473c5730b5c76ebbc3da99832f5c48bd08e3b2",
-      "download_count": 124,
+      "download_count": 170,
       "created_at": "2026-12-01T03:34:55Z",
       "updated_at": "2026-12-01T03:34:56Z",
       "browser_download_url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-apple-darwin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3277960,
       "digest": "sha256:275d91f4f695cd26a1f296154e4073ff1efbbe7ebbdd6d041ed5cd5dd96ebf1b",
-      "download_count": 681,
+      "download_count": 996,
       "created_at": "2026-12-01T03:35:15Z",
       "updated_at": "2026-12-01T03:35:16Z",
       "browser_download_url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-pc-windows-msvc.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8315447,
       "digest": "sha256:e9f7ad767336661a22b4977e929bdb8fef3d3d1ddb630e0cace651058e762681",
-      "download_count": 19976,
+      "download_count": 25812,
       "created_at": "2026-12-01T03:35:06Z",
       "updated_at": "2026-12-01T03:35:07Z",
       "browser_download_url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-unknown-linux-musl.tar.gz"
