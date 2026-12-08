@@ -30,7 +30,7 @@ x install typos
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 2/24 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 1/15 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -47,22 +47,22 @@ x install typos
 
 ## 流行度
 
-- **Star**: 4,244 · **Fork**: 198 · **开放 issue**: 594 · **贡献者**: 93
+- **Star**: 4,245 · **Fork**: 198 · **开放 issue**: 595 · **贡献者**: 93
 
 ## 累计统计
 
-- **发布数**: 307 · **已合并 PR**: 747 · **开放 PR**: 24 · **已关闭 issue**: 464 · **开放 issue**: 130 · **提交数**: 3095
+- **发布数**: 307 · **已合并 PR**: 747 · **开放 PR**: 24 · **已关闭 issue**: 464 · **开放 issue**: 131 · **提交数**: 3095
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 9 | 1 | 4 | 4 | 27 |
-| last60d | 2026-10-07 | 4 | 13 | 1 | 6 | 4 | 36 |
-| 90d | 2026-09-07 | 8 | 24 | 1 | 9 | 5 | 63 |
-| last180d | 2026-06-09 | 13 | 42 | 4 | 21 | 7 | 135 |
-| 360d | 2025-12-11 | 36 | 94 | 8 | 61 | 27 | 332 |
-| last720d | 2024-12-16 | 81 | 197 | 15 | 148 | 49 | 873 |
+| 30d | 2026-11-08 | 3 | 9 | 1 | 2 | 5 | 19 |
+| last60d | 2026-10-09 | 4 | 13 | 1 | 6 | 5 | 36 |
+| 90d | 2026-09-09 | 8 | 24 | 1 | 9 | 6 | 61 |
+| last180d | 2026-06-11 | 13 | 42 | 4 | 21 | 8 | 134 |
+| 360d | 2025-12-13 | 36 | 94 | 8 | 61 | 28 | 330 |
+| last720d | 2024-12-18 | 80 | 197 | 15 | 148 | 50 | 866 |
 
 ## Release 资产
 
@@ -84,4 +84,4 @@ typos 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:58:31Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:17:56Z._
