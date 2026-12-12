@@ -1,25 +1,16 @@
-- repo: chocolatey
-  binname: typos
-  visiblename: Typos
-  version: 1.52.1
+- repo: nix_stable_25_11
+  srcname: typos
+  visiblename: typos
+  version: 1.39.2
   origversion: null
   status: outdated
   summary: Source code spell checker
-- repo: solus
-  srcname: typos
-  binname: typos-dbginfo
-  visiblename: typos-dbginfo
-  version: 1.52.2
-  origversion: null
-  status: outdated
-  summary: Debug symbols for typos
   maintainers:
-    - clint@eschberger.info
+    - megoettlinger@gmail.com
+    - contact@christophjabs.info
   licenses:
     - Apache-2.0
     - MIT
-  categories:
-    - debug
 - repo: alpine_3_22
   subrepo: community
   srcname: typos
@@ -92,6 +83,32 @@
   visiblename: typos-doc
   version: 1.47.1
   origversion: 1.47.1-r0
+  status: outdated
+  summary: Source code spell checker (documentation)
+  maintainers:
+    - matthias@ahouansou.cz
+  licenses:
+    - MIT OR Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: typos
+  binname: typos
+  visiblename: typos
+  version: 1.52.2
+  origversion: 1.52.2-r0
+  status: outdated
+  summary: Source code spell checker
+  maintainers:
+    - matthias@ahouansou.cz
+  licenses:
+    - MIT OR Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: typos
+  binname: typos-doc
+  visiblename: typos-doc
+  version: 1.52.2
+  origversion: 1.52.2-r0
   status: outdated
   summary: Source code spell checker (documentation)
   maintainers:
@@ -176,6 +193,13 @@
   licenses:
     - Apache-2.0
     - MIT
+- repo: chocolatey
+  binname: typos
+  visiblename: Typos
+  version: 1.52.1
+  origversion: null
+  status: outdated
+  summary: Source code spell checker
 - repo: freebsd
   srcname: textproc/typos
   binname: typos
@@ -275,19 +299,6 @@
   licenses:
     - Apache-2.0
     - MIT
-- repo: nix_stable_25_11
-  srcname: typos
-  visiblename: typos
-  version: 1.39.2
-  origversion: null
-  status: outdated
-  summary: Source code spell checker
-  maintainers:
-    - megoettlinger@gmail.com
-    - contact@christophjabs.info
-  licenses:
-    - Apache-2.0
-    - MIT
 - repo: nix_stable_26_05
   srcname: typos
   visiblename: typos
@@ -314,9 +325,9 @@
 - repo: nix_unstable
   srcname: typos
   visiblename: typos
-  version: 1.52.2
+  version: 1.53.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Source code spell checker
   maintainers:
     - megoettlinger@gmail.com
@@ -333,9 +344,9 @@
 - repo: slackbuilds
   srcname: development/typos
   visiblename: development/typos
-  version: 1.51.1
+  version: 1.53.0
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - andrew.clemons@gmail.com
   categories:
@@ -355,6 +366,21 @@
     - MIT
   categories:
     - programming.tools
+- repo: solus
+  srcname: typos
+  binname: typos-dbginfo
+  visiblename: typos-dbginfo
+  version: 1.52.2
+  origversion: null
+  status: outdated
+  summary: Debug symbols for typos
+  maintainers:
+    - clint@eschberger.info
+  licenses:
+    - Apache-2.0
+    - MIT
+  categories:
+    - debug
 - repo: spack
   srcname: typos
   visiblename: typos
