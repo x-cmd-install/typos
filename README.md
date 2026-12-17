@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.53.0` (2026-12-01)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-17
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 4,250 · **Forks**: 204 · **Open issues**: 595 · **Contributors**: 93
+- **Stars**: 4,252 · **Forks**: 205 · **Open issues**: 595 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 307 · **Merged PRs**: 747 · **Open PRs**: 26 · **Closed issues**: 464 · **Open issues**: 131 · **Commits**: 3095
+- **Releases**: 307 · **Merged PRs**: 747 · **Open PRs**: 24 · **Closed issues**: 464 · **Open issues**: 131 · **Commits**: 3096
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 7 | 3 | 0 | 5 | 13 |
-| last60d | 2026-10-17 | 4 | 13 | 3 | 6 | 5 | 36 |
-| 90d | 2026-09-17 | 7 | 23 | 3 | 9 | 6 | 53 |
-| last180d | 2026-06-19 | 13 | 42 | 6 | 20 | 8 | 134 |
-| 360d | 2025-12-21 | 36 | 93 | 10 | 58 | 25 | 327 |
-| last720d | 2024-12-26 | 80 | 196 | 17 | 148 | 50 | 862 |
+| 30d | 2026-11-17 | 1 | 7 | 1 | 0 | 5 | 14 |
+| last60d | 2026-10-18 | 4 | 13 | 1 | 6 | 5 | 37 |
+| 90d | 2026-09-18 | 7 | 22 | 1 | 9 | 6 | 54 |
+| last180d | 2026-06-20 | 13 | 42 | 4 | 20 | 8 | 135 |
+| 360d | 2025-12-22 | 36 | 93 | 8 | 58 | 25 | 328 |
+| last720d | 2024-12-27 | 80 | 196 | 15 | 148 | 50 | 863 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for typos lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:53:58Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:13:30Z._
