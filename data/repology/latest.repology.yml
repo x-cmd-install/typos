@@ -1,16 +1,26 @@
-- repo: nix_stable_25_11
-  srcname: typos
+- repo: aosc
+  srcname: app-utils/typos
+  binname: typos
   visiblename: typos
-  version: 1.39.2
+  version: 1.44.0
   origversion: null
   status: outdated
-  summary: Source code spell checker
+  summary: Tool to find and correct spelling mistakes (typos) in source code
   maintainers:
-    - megoettlinger@gmail.com
-    - contact@christophjabs.info
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
+- repo: arch
+  subrepo: extra
+  srcname: typos
+  binname: typos
+  visiblename: typos
+  version: 1.53.0
+  origversion: 1.53.0-1
+  status: newest
+  summary: Source code spell checker
   licenses:
-    - Apache-2.0
-    - MIT
+    - MIT OR Apache-2.0
 - repo: alpine_3_22
   subrepo: community
   srcname: typos
@@ -157,29 +167,6 @@
     - Apache-2.0 or MIT
   categories:
     - Development/Tools
-- repo: aosc
-  srcname: app-utils/typos
-  binname: typos
-  visiblename: typos
-  version: 1.44.0
-  origversion: null
-  status: outdated
-  summary: Tool to find and correct spelling mistakes (typos) in source code
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: arch
-  subrepo: extra
-  srcname: typos
-  binname: typos
-  visiblename: typos
-  version: 1.53.0
-  origversion: 1.53.0-1
-  status: newest
-  summary: Source code spell checker
-  licenses:
-    - MIT OR Apache-2.0
 - repo: aur
   srcname: typos-git
   binname: typos-git
@@ -205,7 +192,7 @@
   binname: typos
   visiblename: textproc/typos
   version: 1.53.0
-  origversion: null
+  origversion: 1.53.0_1
   status: newest
   summary: Source code spell checker
   maintainers:
@@ -232,9 +219,9 @@
   srcname: typos
   binname: typos
   visiblename: typos
-  version: 1.52.2
-  origversion: 1.52.2-1
-  status: outdated
+  version: 1.53.0
+  origversion: 1.53.0-1
+  status: newest
   summary: Source code spell checker
   licenses:
     - MIT OR Apache-2.0
@@ -296,6 +283,19 @@
   maintainers:
     - figsoda@pm.me
     - megoettlinger@gmail.com
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_25_11
+  srcname: typos
+  visiblename: typos
+  version: 1.39.2
+  origversion: null
+  status: outdated
+  summary: Source code spell checker
+  maintainers:
+    - megoettlinger@gmail.com
+    - contact@christophjabs.info
   licenses:
     - Apache-2.0
     - MIT
