@@ -2,25 +2,25 @@ about:
   description: "Source code spell checker"
   license: Apache-2.0
   homepage: 
-  head: fdb9035
+  head: d54990f
   archived: false
-  latestVersion: "v1.54.0"
-  latestRelease: "v1.54.0"
+  latestVersion: "v1.54.1"
+  latestRelease: "v1.54.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:23:38Z
+  collectedAt: 2027-01-02T06:53:45Z
 timeline:
   created: 2019-04-16
-  lastCommit: 2027-01-01
-  lastVersion: 2027-01-01
-  lastRelease: 2027-01-01
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
   lastPrerelease: 
 popularity:
-  star: 4266
+  star: 4268
   watcher: 8
-  fork: 206
-  release: 308
+  fork: 205
+  release: 309
   contributor: 93
-  pullRequest: 1037
+  pullRequest: 1038
   issue: 597
 language:
   Rust: 20478300
@@ -35,63 +35,63 @@ language:
 totalBytes: 20504411
 recent:
   last30d:
-    since: 2026-12-02
-    release: 1
-    mergedPR: 4
+    since: 2026-12-03
+    release: 2
+    mergedPR: 5
     openPR: 1
-    closedIssue: 0
-    openIssue: 3
-    commit: 8
+    closedIssue: 1
+    openIssue: 2
+    commit: 11
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 5
     mergedPR: 14
     openPR: 1
     closedIssue: 6
-    openIssue: 6
-    commit: 35
+    openIssue: 5
+    commit: 38
   last90d:
-    since: 2026-10-03
-    release: 7
+    since: 2026-10-04
+    release: 8
     mergedPR: 19
     openPR: 1
-    closedIssue: 9
-    openIssue: 6
-    commit: 50
+    closedIssue: 10
+    openIssue: 5
+    commit: 53
   last180d:
-    since: 2026-07-05
-    release: 13
-    mergedPR: 42
+    since: 2026-07-06
+    release: 14
+    mergedPR: 43
     openPR: 4
-    closedIssue: 18
-    openIssue: 9
-    commit: 131
+    closedIssue: 19
+    openIssue: 8
+    commit: 134
   last360d:
-    since: 2026-01-06
-    release: 35
-    mergedPR: 93
+    since: 2026-01-07
+    release: 36
+    mergedPR: 91
     openPR: 8
-    closedIssue: 57
-    openIssue: 26
-    commit: 309
+    closedIssue: 58
+    openIssue: 24
+    commit: 312
   last720d:
-    since: 2025-01-11
-    release: 77
-    mergedPR: 181
+    since: 2025-01-12
+    release: 78
+    mergedPR: 182
     openPR: 14
-    closedIssue: 143
-    openIssue: 49
-    commit: 801
+    closedIssue: 144
+    openIssue: 48
+    commit: 805
 total:
-  release: 308
-  mergedPR: 751
+  release: 309
+  mergedPR: 752
   openPR: 24
-  closedIssue: 465
-  openIssue: 132
-  commit: 3104
+  closedIssue: 466
+  openIssue: 131
+  commit: 3108
 ---
 path: /home/runner/.x-repo/github.com/crate-ci/typos
-collectedAt: 2027-01-01T07:23:53Z
+collectedAt: 2027-01-02T06:54:02Z
 loc:
   Rust:
     code: 10543
@@ -155,8 +155,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 2034
-    blanks: 1172
+    comments: 2038
+    blanks: 1175
     files: 19
   Text:
     code: 0
@@ -165,8 +165,8 @@ loc:
     files: 7
 total:
   code: 13276
-  comments: 2874
-  blanks: 2486
+  comments: 2878
+  blanks: 2489
   files: 167
 ---
 date: "2026-12-28"
@@ -275,4 +275,4 @@ checks:
     details:
       - 'Info: all commits (23) are checked with a SAST tool'
 ---
-{"id":505985466,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOCtXHDs4eKLm6","tag_name":"v1.54.0","target_commitish":"main","name":"v1.54.0","draft":false,"immutable":true,"prerelease":false,"created_at":"2027-01-01T00:43:34Z","updated_at":"2027-01-01T00:56:20Z","published_at":"2027-01-01T00:56:20Z","assets":[{"id":981039693,"node_id":"RA_kwDOCtXHDs46eXpN","name":"typos-v1.54.0-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":3348013,"digest":"sha256:eecafd50439ba793156a847aaef03595e8b9f3484229a903f7f9052eb9151687","download_count":30,"created_at":"2027-01-01T00:50:58Z","updated_at":"2027-01-01T00:50:59Z"},{"id":981040020,"node_id":"RA_kwDOCtXHDs46eXuU","name":"typos-v1.54.0-aarch64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":3086144,"digest":"sha256:f4a11db7e8d547657efe246eed0a5faaf648f8301cba2ba24f32551871d90ad7","download_count":6,"created_at":"2027-01-01T00:51:04Z","updated_at":"2027-01-01T00:51:04Z"},{"id":981031480,"node_id":"RA_kwDOCtXHDs46eVo4","name":"typos-v1.54.0-aarch64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":7108520,"digest":"sha256:a3a39e4f0c108e27ec38a984f9b0c7fab28f2beca5152b764c9df7e77b3c9242","download_count":535,"created_at":"2027-01-01T00:48:36Z","updated_at":"2027-01-01T00:48:38Z"},{"id":981057813,"node_id":"RA_kwDOCtXHDs46ecEV","name":"typos-v1.54.0-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":3451645,"digest":"sha256:519380682edb203636deb7636b17c1afc328544f213f4ca6e136ba4368df0616","download_count":16,"created_at":"2027-01-01T00:56:07Z","updated_at":"2027-01-01T00:56:08Z"},{"id":981037958,"node_id":"RA_kwDOCtXHDs46eXOG","name":"typos-v1.54.0-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":3247198,"digest":"sha256:37c04ce3b64345871fe12f13702cb060db609b6d7b9aa7ce617630da293a5dea","download_count":80,"created_at":"2027-01-01T00:50:29Z","updated_at":"2027-01-01T00:50:34Z"},{"id":981034224,"node_id":"RA_kwDOCtXHDs46eWTw","name":"typos-v1.54.0-x86_64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":8127353,"digest":"sha256:12111285386a5aac0785547f4472f20d82194b95fe0db5bdf525eae20bb9c52b","download_count":948,"created_at":"2027-01-01T00:49:24Z","updated_at":"2027-01-01T00:49:25Z"}],"body":"## [1.54.0] - 2027-01-01\n\n### Features\n\n- Updated the dictionary with the [December 2026](https://github.com/crate-ci/typos/issues/1658) changes"}
+{"id":507161642,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOCtXHDs4eOqwq","tag_name":"v1.54.1","target_commitish":"main","name":"v1.54.1","draft":false,"immutable":true,"prerelease":false,"created_at":"2027-01-02T02:40:00Z","updated_at":"2027-01-02T02:45:39Z","published_at":"2027-01-02T02:45:39Z","assets":[{"id":987233925,"node_id":"RA_kwDOCtXHDs461_6F","name":"typos-v1.54.1-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":3266291,"digest":"sha256:22741acbf3a9f9b7d70bac5219a93594840f32ec646653eb15b86b9ec3d3ac57","download_count":22,"created_at":"2027-01-02T02:45:25Z","updated_at":"2027-01-02T02:45:26Z"},{"id":987224713,"node_id":"RA_kwDOCtXHDs4619qJ","name":"typos-v1.54.1-aarch64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":3068771,"digest":"sha256:bc4f51775101a732231c4bdbdb8870ed3010f7f5eb999bcce021892e0107e09c","download_count":6,"created_at":"2027-01-02T02:43:00Z","updated_at":"2027-01-02T02:43:05Z"},{"id":987222021,"node_id":"RA_kwDOCtXHDs4619AF","name":"typos-v1.54.1-aarch64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":6822663,"digest":"sha256:714fb318cfb536f31919d11b9876207ee2eae12b60f9d1ed6e9ca457e0ee273a","download_count":33,"created_at":"2027-01-02T02:42:18Z","updated_at":"2027-01-02T02:42:29Z"},{"id":987233213,"node_id":"RA_kwDOCtXHDs461_u9","name":"typos-v1.54.1-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":3354149,"digest":"sha256:cb87c4f7f191911392c6a4f192ce1ca97eeeeb7ad6f7e7a1b898848ec8512fe3","download_count":12,"created_at":"2027-01-02T02:45:14Z","updated_at":"2027-01-02T02:45:15Z"},{"id":987227270,"node_id":"RA_kwDOCtXHDs461-SG","name":"typos-v1.54.1-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":3225130,"digest":"sha256:b47b47694578064d30fa1f13b5f05b87edc9dda81ca9fdc05630c1f1cdb47525","download_count":61,"created_at":"2027-01-02T02:43:43Z","updated_at":"2027-01-02T02:43:46Z"},{"id":987223937,"node_id":"RA_kwDOCtXHDs4619eB","name":"typos-v1.54.1-x86_64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":7824134,"digest":"sha256:35f9abe76a0aa880fec9c7a26534382802481387c1e17635b0988eb76690d295","download_count":574,"created_at":"2027-01-02T02:42:48Z","updated_at":"2027-01-02T02:42:49Z"}],"body":"## [1.54.1] - 2027-01-02\n\n### Fixes\n\n- Dnn't correct `quartically`"}
