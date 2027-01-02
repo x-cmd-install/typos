@@ -41,39 +41,39 @@ x install typos
 
 ## 发布
 
-- **最新版本**: `v1.54.0` (2027-01-01)
-- **最近提交**: 2027-01-01
+- **最新版本**: `v1.54.1` (2027-01-02)
+- **最近提交**: 2027-01-02
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 4,266 · **Fork**: 206 · **开放 issue**: 597 · **贡献者**: 93
+- **Star**: 4,268 · **Fork**: 205 · **开放 issue**: 597 · **贡献者**: 93
 
 ## 累计统计
 
-- **发布数**: 308 · **已合并 PR**: 751 · **开放 PR**: 24 · **已关闭 issue**: 465 · **开放 issue**: 132 · **提交数**: 3104
+- **发布数**: 309 · **已合并 PR**: 752 · **开放 PR**: 24 · **已关闭 issue**: 466 · **开放 issue**: 131 · **提交数**: 3108
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 4 | 1 | 0 | 3 | 8 |
-| last60d | 2026-11-02 | 5 | 14 | 1 | 6 | 6 | 35 |
-| 90d | 2026-10-03 | 7 | 19 | 1 | 9 | 6 | 50 |
-| last180d | 2026-07-05 | 13 | 42 | 4 | 18 | 9 | 131 |
-| 360d | 2026-01-06 | 35 | 93 | 8 | 57 | 26 | 309 |
-| last720d | 2025-01-11 | 77 | 181 | 14 | 143 | 49 | 801 |
+| 30d | 2026-12-03 | 2 | 5 | 1 | 1 | 2 | 11 |
+| last60d | 2026-11-03 | 5 | 14 | 1 | 6 | 5 | 38 |
+| 90d | 2026-10-04 | 8 | 19 | 1 | 10 | 5 | 53 |
+| last180d | 2026-07-06 | 14 | 43 | 4 | 19 | 8 | 134 |
+| 360d | 2026-01-07 | 36 | 91 | 8 | 58 | 24 | 312 |
+| last720d | 2025-01-12 | 78 | 182 | 14 | 144 | 48 | 805 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [typos-v1.54.0-aarch64-apple-darwin.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-aarch64-apple-darwin.tar.gz) | 3.2 MiB | `native/darwin/arm64` |
-| [typos-v1.54.0-aarch64-pc-windows-msvc.zip](https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-aarch64-pc-windows-msvc.zip) | 2.9 MiB | `native/win/arm64` |
-| [typos-v1.54.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-aarch64-unknown-linux-musl.tar.gz) | 6.8 MiB | `native/linux/arm64/musl` |
-| [typos-v1.54.0-x86_64-apple-darwin.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-x86_64-apple-darwin.tar.gz) | 3.3 MiB | `native/darwin/x64` |
-| [typos-v1.54.0-x86_64-pc-windows-msvc.zip](https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-x86_64-pc-windows-msvc.zip) | 3.1 MiB | `native/win/x64` |
-| [typos-v1.54.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-x86_64-unknown-linux-musl.tar.gz) | 7.8 MiB | `native/linux/x64/musl` |
+| [typos-v1.54.1-aarch64-apple-darwin.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-aarch64-apple-darwin.tar.gz) | 3.1 MiB | `native/darwin/arm64` |
+| [typos-v1.54.1-aarch64-pc-windows-msvc.zip](https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-aarch64-pc-windows-msvc.zip) | 2.9 MiB | `native/win/arm64` |
+| [typos-v1.54.1-aarch64-unknown-linux-musl.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-aarch64-unknown-linux-musl.tar.gz) | 6.5 MiB | `native/linux/arm64/musl` |
+| [typos-v1.54.1-x86_64-apple-darwin.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-x86_64-apple-darwin.tar.gz) | 3.2 MiB | `native/darwin/x64` |
+| [typos-v1.54.1-x86_64-pc-windows-msvc.zip](https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-x86_64-pc-windows-msvc.zip) | 3.1 MiB | `native/win/x64` |
+| [typos-v1.54.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-x86_64-unknown-linux-musl.tar.gz) | 7.5 MiB | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -84,4 +84,4 @@ typos 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:24:16Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:54:23Z._
